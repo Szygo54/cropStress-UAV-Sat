@@ -1,0 +1,4 @@
+Klasa kondycji łanu (K-Means),Pow. UAV (ha),Pow. RF Blokowa (ha),Pow. RF LODO (ha),Udział UAV (%),Średnie UAV_NDVI,IoU Surowy PS (%),IoU RF Blokowa (%),IoU RF LODO (%)
+Strefa 1: Silny stres,0.87,0.78,0.73,39.8,0.421,62.0,63.6,63.1
+Strefa 2: Umiarkowany stres,0.82,0.66,1.22,37.5,0.549,40.8,33.4,48.9
+Strefa 3: Optymalna wegetacja,0.49,0.74,0.22,22.7,0.655,44.6,46.8,31.2
