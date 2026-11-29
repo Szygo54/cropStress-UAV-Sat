@@ -1,7 +1,7 @@
 Konfiguracja cech (Ablacja),Liczba cech,NDVI R2 (Bezpośr.),NDVI R2 (Różnica UAV-PS),SAVI R2 (Bezpośr.),SAVI R2 (Różnica UAV-PS),RENDVI R2 (Bezpośr.),RENDVI R2 (Różnica UAV-PS),NDWI R2 (Bezpośr.),NDWI R2 (Różnica UAV-PS)
-1. Bazowe (5 wsk. bez CIre),5,0.671,0.671,0.622,0.624,0.563,0.565,0.679,0.683
-2. + Surowe pasma (5 pasm),10,0.67,0.669,0.62,0.618,0.566,0.57,0.678,0.679
-3. + Interakcje glebowe,13,0.673,0.673,0.622,0.619,0.566,0.568,0.681,0.684
-4. + Sąsiedztwo 3x3 (bez Z-score),28,0.72,0.726,0.676,0.678,0.637,0.645,0.721,0.725
-5. Pełny satelitarny (+3x3 +Z-score),33,0.721,0.727,0.677,0.681,0.642,0.649,0.719,0.725
-6. Górna granica referencyjna (+FVC),29,0.861,0.862,0.807,0.803,0.755,0.755,0.803,0.809
+1. Bazowe (5 wsk. bez CIre),5,0.683,0.684,0.615,0.617,0.6,0.603,0.663,0.666
+2. + Surowe pasma (5 pasm),10,0.685,0.683,0.615,0.614,0.606,0.605,0.665,0.666
+3. + Interakcje glebowe,13,0.687,0.687,0.616,0.613,0.605,0.604,0.666,0.666
+4. + Sąsiedztwo 3x3 (bez Z-score),28,0.728,0.73,0.67,0.669,0.671,0.67,0.709,0.709
+5. Pełny satelitarny (+3x3 +Z-score),33,0.731,0.732,0.672,0.67,0.676,0.674,0.708,0.71
+6. Górna granica referencyjna (+FVC),29,0.865,0.866,0.798,0.794,0.78,0.778,0.789,0.792
