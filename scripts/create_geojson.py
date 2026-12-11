@@ -1,14 +1,24 @@
+import os
 import json
+
+# 1. Czyszczenie globalnych zmiennych po PostGIS zanim załadują się biblioteki GIS
+os.environ.pop("PROJ_LIB", None)
+os.environ.pop("PROJ_DATA", None)
+
+import pyproj
+proj_dir = pyproj.datadir.get_data_dir()
+os.environ["PROJ_DATA"] = proj_dir
+os.environ["PROJ_LIB"] = proj_dir
+
 import rasterio
 from rasterio.warp import transform_geom
 
-tif_path = "Wegrzce_tify/02D2710.tif"  # Ścieżka do dowolnego nalotu z Węgrzc
-geojson_path = "results/geojson/dziekanowice_aoi-27-10.geojson"
+tif_path = "Wegrzce_tify/01W1008s.tif"
+geojson_path = "results/geojson/wegrzce-10-08s.geojson"
 
 with rasterio.open(tif_path) as src:
     b = src.bounds
     
-    # 1. Budujemy prostokąt (Polygon) z narożników TIFF-a
     geom_orig = {
         "type": "Polygon",
         "coordinates": [[
@@ -16,14 +26,14 @@ with rasterio.open(tif_path) as src:
             [b.left, b.top],
             [b.right, b.top],
             [b.right, b.bottom],
-            [b.left, b.bottom]  # Zamknięcie poligonu (pierwszy i ostatni punkt taki sam)
+            [b.left, b.bottom]
         ]]
     }
     
-    # 2. Transformujemy z układu TIFF-a na WGS84 (EPSG:4326) wymagany przez Planet API
+    # Jeśli plik jest już w WGS84 (EPSG:4326), nie trzeba go nawet transformować,
+    # ale z naprawionym PROJ transform_geom zadziała uniwersalnie dla dowolnego CRS
     geom_wgs84 = transform_geom(src.crs, "EPSG:4326", geom_orig)
 
-# 3. Opakowujemy w pełną strukturę pliku GeoJSON (do podglądu np. w QGIS)
 geojson_data = {
     "type": "FeatureCollection",
     "features": [{
@@ -33,6 +43,7 @@ geojson_data = {
     }]
 }
 
+os.makedirs(os.path.dirname(geojson_path), exist_ok=True)
 with open(geojson_path, "w", encoding="utf-8") as f:
     json.dump(geojson_data, f, indent=2)
 
