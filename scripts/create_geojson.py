@@ -13,7 +13,7 @@ os.environ["PROJ_LIB"] = proj_dir
 import rasterio
 from rasterio.warp import transform_geom
 
-tif_path = "Wegrzce_tify/01W1008s.tif"
+tif_path = "Wegrzce_tify/01W1008s_clip.tif"
 geojson_path = "results/geojson/wegrzce-10-08s.geojson"
 
 with rasterio.open(tif_path) as src:

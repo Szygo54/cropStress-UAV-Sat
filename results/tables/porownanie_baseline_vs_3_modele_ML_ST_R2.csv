@@ -1,0 +1,6 @@
+Wskaźnik,Surowy PS (Raw),Stały offset,Regresja 1D (Lin1D),Ridge (24 cechy),Random Forest (24 cechy),Gradient Boosting (24 cechy)
+NDVI,-3.947,0.302,0.379,0.533,0.492,0.489
+SAVI,-2.687,0.389,0.358,0.48,0.459,0.429
+EVI,-3.379,0.393,0.358,0.509,0.472,0.446
+RENDVI,-4.551,0.466,0.495,0.418,0.423,0.404
+CIre,-5.279,0.511,0.498,0.436,0.444,0.436

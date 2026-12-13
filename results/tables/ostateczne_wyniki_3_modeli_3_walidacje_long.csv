@@ -1,0 +1,46 @@
+Wskaźnik,Walidacja,Model,R2,RMSE
+NDVI,Blokowa (30x30 m),Ridge,0.687,0.059
+NDVI,Blokowa (30x30 m),Random Forest,0.739,0.054
+NDVI,Blokowa (30x30 m),Gradient Boosting,0.733,0.054
+NDVI,Czasowa (LODO),Ridge,0.547,0.071
+NDVI,Czasowa (LODO),Random Forest,0.509,0.074
+NDVI,Czasowa (LODO),Gradient Boosting,0.513,0.073
+NDVI,Blokowo-czasowa (ST-CV),Ridge,0.533,0.072
+NDVI,Blokowo-czasowa (ST-CV),Random Forest,0.492,0.075
+NDVI,Blokowo-czasowa (ST-CV),Gradient Boosting,0.489,0.075
+SAVI,Blokowa (30x30 m),Ridge,0.606,0.05
+SAVI,Blokowa (30x30 m),Random Forest,0.665,0.046
+SAVI,Blokowa (30x30 m),Gradient Boosting,0.658,0.047
+SAVI,Czasowa (LODO),Ridge,0.492,0.057
+SAVI,Czasowa (LODO),Random Forest,0.473,0.058
+SAVI,Czasowa (LODO),Gradient Boosting,0.446,0.06
+SAVI,Blokowo-czasowa (ST-CV),Ridge,0.48,0.058
+SAVI,Blokowo-czasowa (ST-CV),Random Forest,0.459,0.059
+SAVI,Blokowo-czasowa (ST-CV),Gradient Boosting,0.429,0.06
+EVI,Blokowa (30x30 m),Ridge,0.636,0.056
+EVI,Blokowa (30x30 m),Random Forest,0.69,0.051
+EVI,Blokowa (30x30 m),Gradient Boosting,0.687,0.051
+EVI,Czasowa (LODO),Ridge,0.522,0.064
+EVI,Czasowa (LODO),Random Forest,0.485,0.066
+EVI,Czasowa (LODO),Gradient Boosting,0.471,0.067
+EVI,Blokowo-czasowa (ST-CV),Ridge,0.509,0.064
+EVI,Blokowo-czasowa (ST-CV),Random Forest,0.472,0.067
+EVI,Blokowo-czasowa (ST-CV),Gradient Boosting,0.446,0.068
+RENDVI,Blokowa (30x30 m),Ridge,0.591,0.05
+RENDVI,Blokowa (30x30 m),Random Forest,0.652,0.046
+RENDVI,Blokowa (30x30 m),Gradient Boosting,0.65,0.046
+RENDVI,Czasowa (LODO),Ridge,0.441,0.059
+RENDVI,Czasowa (LODO),Random Forest,0.458,0.058
+RENDVI,Czasowa (LODO),Gradient Boosting,0.439,0.059
+RENDVI,Blokowo-czasowa (ST-CV),Ridge,0.418,0.06
+RENDVI,Blokowo-czasowa (ST-CV),Random Forest,0.423,0.059
+RENDVI,Blokowo-czasowa (ST-CV),Gradient Boosting,0.404,0.06
+CIre,Blokowa (30x30 m),Ridge,0.61,0.232
+CIre,Blokowa (30x30 m),Random Forest,0.655,0.219
+CIre,Blokowa (30x30 m),Gradient Boosting,0.654,0.219
+CIre,Czasowa (LODO),Ridge,0.454,0.275
+CIre,Czasowa (LODO),Random Forest,0.457,0.274
+CIre,Czasowa (LODO),Gradient Boosting,0.46,0.273
+CIre,Blokowo-czasowa (ST-CV),Ridge,0.436,0.279
+CIre,Blokowo-czasowa (ST-CV),Random Forest,0.444,0.278
+CIre,Blokowo-czasowa (ST-CV),Gradient Boosting,0.436,0.28
