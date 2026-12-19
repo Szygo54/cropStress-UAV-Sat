@@ -1,0 +1,21 @@
+Model,Walidacja,Konfiguracja,Liczba_cech,NDVI_R2,NDVI_RMSE,EVI_R2,EVI_RMSE,SAVI_R2,SAVI_RMSE,RENDVI_R2,RENDVI_RMSE
+Random Forest,Blokowa (30x30 m),1. Bazowe (4 wskaźniki PS),4,0.694,0.058,0.634,0.056,0.606,0.05,0.585,0.05
+Random Forest,Blokowo-czasowa (ST-CV),1. Bazowe (4 wskaźniki PS),4,0.487,0.075,0.43,0.069,0.426,0.061,0.389,0.061
+Ridge,Blokowa (30x30 m),1. Bazowe (4 wskaźniki PS),4,0.658,0.062,0.605,0.058,0.579,0.052,0.554,0.052
+Ridge,Blokowo-czasowa (ST-CV),1. Bazowe (4 wskaźniki PS),4,0.546,0.071,0.523,0.064,0.493,0.057,0.415,0.06
+Random Forest,Blokowa (30x30 m),2. + Surowe pasma (5 pasm),9,0.7,0.058,0.641,0.055,0.611,0.05,0.601,0.049
+Random Forest,Blokowo-czasowa (ST-CV),2. + Surowe pasma (5 pasm),9,0.485,0.076,0.428,0.07,0.426,0.061,0.389,0.061
+Ridge,Blokowa (30x30 m),2. + Surowe pasma (5 pasm),9,0.673,0.06,0.615,0.057,0.589,0.051,0.564,0.052
+Ridge,Blokowo-czasowa (ST-CV),2. + Surowe pasma (5 pasm),9,0.559,0.07,0.532,0.063,0.514,0.056,0.412,0.06
+Random Forest,Blokowa (30x30 m),3. + Interakcje glebowe,12,0.707,0.057,0.641,0.055,0.613,0.05,0.601,0.049
+Random Forest,Blokowo-czasowa (ST-CV),3. + Interakcje glebowe,12,0.517,0.073,0.463,0.067,0.47,0.058,0.412,0.06
+Ridge,Blokowa (30x30 m),3. + Interakcje glebowe,12,0.675,0.06,0.614,0.057,0.589,0.051,0.569,0.051
+Ridge,Blokowo-czasowa (ST-CV),3. + Interakcje glebowe,12,0.55,0.071,0.523,0.064,0.505,0.056,0.418,0.06
+Random Forest,Blokowa (30x30 m),4. Pełny satelitarny (+3x3),24,0.739,0.054,0.69,0.051,0.665,0.046,0.652,0.046
+Random Forest,Blokowo-czasowa (ST-CV),4. Pełny satelitarny (+3x3),24,0.492,0.075,0.472,0.067,0.459,0.059,0.423,0.059
+Ridge,Blokowa (30x30 m),4. Pełny satelitarny (+3x3),24,0.687,0.059,0.636,0.056,0.606,0.05,0.591,0.05
+Ridge,Blokowo-czasowa (ST-CV),4. Pełny satelitarny (+3x3),24,0.533,0.072,0.509,0.064,0.48,0.058,0.418,0.06
+Random Forest,Blokowa (30x30 m),5. Górna granica referencyjna (+FVC),25,0.885,0.036,0.778,0.043,0.772,0.038,0.764,0.038
+Random Forest,Blokowo-czasowa (ST-CV),5. Górna granica referencyjna (+FVC),25,0.672,0.06,0.547,0.062,0.578,0.052,0.608,0.049
+Ridge,Blokowa (30x30 m),5. Górna granica referencyjna (+FVC),25,0.782,0.049,0.701,0.05,0.687,0.045,0.664,0.045
+Ridge,Blokowo-czasowa (ST-CV),5. Górna granica referencyjna (+FVC),25,0.604,0.066,0.568,0.06,0.547,0.054,0.534,0.053
