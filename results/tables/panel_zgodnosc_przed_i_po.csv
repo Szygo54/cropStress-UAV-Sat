@@ -1,0 +1,16 @@
+Nalot,Wskaźnik,Dane UAV,n,UAV średnia,PS średnia,Różnica PS − UAV,RMSE,r
+15.09 Węgrzce,NDVI,surowe,2715,0.485,0.723,0.238,0.247,0.671
+15.09 Węgrzce,NDVI,po panelu,2715,0.73,0.723,-0.007,0.04,0.677
+15.09 Węgrzce,RENDVI,surowe (741 nm),2715,0.299,0.462,0.163,0.168,0.754
+15.09 Węgrzce,RENDVI,po panelu (741 nm),2715,0.382,0.462,0.08,0.089,0.755
+15.09 Węgrzce,RENDVI,po panelu (802 nm),2715,0.431,0.462,0.031,0.05,0.747
+06.10 Węgrzce,NDVI,surowe,1371,0.461,0.716,0.255,0.263,0.76
+06.10 Węgrzce,NDVI,po panelu,1371,0.733,0.716,-0.017,0.036,0.762
+06.10 Węgrzce,RENDVI,surowe (741 nm),1371,0.273,0.481,0.207,0.211,0.832
+06.10 Węgrzce,RENDVI,po panelu (741 nm),1371,0.393,0.481,0.088,0.095,0.832
+06.10 Węgrzce,RENDVI,po panelu (802 nm),1371,0.45,0.481,0.031,0.048,0.832
+27.10 Dziekanowice,NDVI,surowe,1543,0.623,0.807,0.184,0.198,0.534
+27.10 Dziekanowice,NDVI,po panelu,1543,0.833,0.807,-0.026,0.043,0.533
+27.10 Dziekanowice,RENDVI,surowe (741 nm),1543,0.373,0.542,0.17,0.183,0.746
+27.10 Dziekanowice,RENDVI,po panelu (741 nm),1543,0.503,0.542,0.039,0.069,0.745
+27.10 Dziekanowice,RENDVI,po panelu (802 nm),1543,0.558,0.542,-0.016,0.061,0.734

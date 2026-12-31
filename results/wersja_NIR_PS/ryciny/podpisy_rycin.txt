@@ -1,0 +1,64 @@
+PODPISY RYCIN DO ROZDZIAŁU 5
+W nawiasach kwadratowych podano nazwę pliku.
+
+5.1
+[moje/wykres_heatmap_korelacja_pearson.png]
+Fig. 5.1. Współczynniki korelacji Pearsona między wskaźnikami wegetacyjnymi z UAV i PlanetScope dla wszystkich terminów łącznie (opracowanie własne).
+
+[moje/wykres_korelacje_w_czasie.png]
+Fig. 5.2. Współczynniki korelacji Pearsona między tymi samymi wskaźnikami z UAV i PlanetScope w kolejnych terminach nalotów (opracowanie własne).
+
+[moje/wykres_scatter_regresja_FVC.png]
+Fig. 5.3. Zależność między wskaźnikami z PlanetScope i UAV na losowej próbie 6000 oczek 3 × 3 m. Kolor oznacza frakcję pokrycia roślinnością (FVC) (opracowanie własne).
+
+
+5.2
+[moje/wykres_ablacja_2x2_RF_vs_Ridge_Blokowa_ST.png]
+Fig. 5.4. Wpływ rozbudowy zestawu cech wejściowych na R² modeli Random Forest i Ridge w walidacji blokowej i blokowo-czasowej (ST-CV). W nawiasach podano liczbę cech, a szarym tłem oznaczono wariant referencyjny z FVC z UAV (opracowanie własne).
+
+[moje/wykres_feature_importance_RF_v2.png]
+Fig. 5.5. Ważność 20 najistotniejszych cech satelitarnych w modelach Random Forest (opracowanie własne).
+
+
+5.3
+[moje/wykres_3_walidacje_R2_3_modele.png]
+Fig. 5.6. Współczynnik determinacji R² modeli Ridge, Random Forest i Gradient Boosting w walidacji blokowej, czasowej (LODO) i blokowo-czasowej (ST-CV) (opracowanie własne).
+
+[moje/wykres_baseline_vs_ML_ST_RMSE.png]
+Fig. 5.7. Błąd RMSE surowych danych PlanetScope, metod bazowych i modeli uczenia maszynowego w walidacji blokowo-czasowej (ST-CV) (opracowanie własne).
+
+[moje/wykres_baseline_vs_ML_ST_R2.png]
+Fig. 5.8. Współczynnik determinacji R² metod bazowych i modeli uczenia maszynowego w walidacji blokowo-czasowej (ST-CV) (opracowanie własne).
+
+
+5.4
+[dodatkowe/dodatkowa_B_bledy_NDVI_w_terminach.png]
+Fig. 5.9. Błąd RMSE i błąd systematyczny (Bias) NDVI w kolejnych terminach pominiętych w uczeniu, walidacja blokowo-czasowa (ST-CV) (opracowanie własne).
+
+
+5.5
+[moje/plansza_kalibracja_bledy_KDE_Ridge_NDVI_01W_2026-10-01.png]
+Fig. 5.10. Kalibracja NDVI modelem Ridge w terminie o najmniejszym błędzie (Węgrzce, 01.10.2026 r.): A) surowe dane PlanetScope, B) referencja UAV, C) wynik w walidacji blokowej, D) wynik w walidacji ST-CV, E–F) mapy błędów, G) rozkłady wartości (opracowanie własne; Imagery © 2026 Planet Labs PBC).
+
+[moje/plansza_kalibracja_bledy_KDE_Ridge_NDVI_01W_2026-09-02.png]
+Fig. 5.11. Kalibracja NDVI modelem Ridge w terminie o największym błędzie, z wartościami niższymi niż z UAV (Węgrzce, 02.09.2026 r.). Oznaczenia jak na Fig. 5.10 (opracowanie własne; Imagery © 2026 Planet Labs PBC).
+
+[moje/plansza_kalibracja_bledy_KDE_Ridge_NDVI_01W_2026-10-03.png]
+Fig. 5.12. Kalibracja NDVI modelem Ridge w terminie z wartościami wyższymi niż z UAV (Węgrzce, 03.10.2026 r.). Oznaczenia jak na Fig. 5.10 (opracowanie własne; Imagery © 2026 Planet Labs PBC).
+
+
+5.6
+[dodatkowe/dodatkowa_D_strefy_dwa_warianty.png]
+Fig. 5.13. Strefy wigoru łanu wyznaczone metodą k-średnich (Węgrzce, 01.10.2026 r.). Górny rząd: progi stref wyznaczone na danych UAV (termin o najwyższej zgodności po kalibracji), dolny rząd: progi wyznaczone osobno dla każdego źródła (opracowanie własne; Imagery © 2026 Planet Labs PBC).
+
+[moje/macierz_pomylek_wigor_lanu_Ridge_ST.png]
+Fig. 5.14. Macierze pomyłek stref wigoru po kalibracji modelem Ridge względem stref z UAV dla wszystkich terminów łącznie: A) wariant względny, B) wariant bezwzględny (opracowanie własne).
+
+
+5.7
+[moje/mapa_test_Dziekanowice_2026-10-27_NDVI.png]
+Fig. 5.15. Wartości NDVI na polu testowym z UAV, z surowych danych PlanetScope i po kalibracji modelem Random Forest (Dziekanowice, 27.10.2026 r.) (opracowanie własne; Imagery © 2026 Planet Labs PBC).
+
+[dodatkowe/dodatkowa_C_Dziekanowice_R2.png]
+Fig. 5.16. Współczynnik determinacji R² metod bazowych i modeli uczenia maszynowego na polu testowym w Dziekanowicach (opracowanie własne).
+

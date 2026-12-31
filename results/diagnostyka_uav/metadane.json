@@ -1,0 +1,613 @@
+[
+ {
+  "plik": "01W1008s_clip.tif",
+  "crs": "EPSG:4326",
+  "dtype": "float32",
+  "nodata": "None",
+  "pasma": 30,
+  "wymiary": [
+   8169,
+   8103
+  ],
+  "piksel_m": [
+   0.03256395289552664,
+   0.03413088910667345
+  ],
+  "transform": [
+   4.5620688843250293e-07,
+   0.0,
+   19.98255655691025,
+   0.0,
+   -3.086701132876938e-07,
+   50.11895746236111
+  ],
+  "bounds": [
+   19.98255655691025,
+   50.11643593620566,
+   19.98625320132722,
+   50.11895746236111
+  ],
+  "tagi": {
+   "DataType": "Generic",
+   "AREA_OR_POINT": "Area"
+  },
+  "opisy": [
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None"
+  ],
+  "tagi_pasma_21": {
+   "RepresentationType": "ATHEMATIC",
+   "STATISTICS_APPROXIMATE": "YES",
+   "STATISTICS_MAXIMUM": "4095",
+   "STATISTICS_MEAN": "1241.2511999805",
+   "STATISTICS_MINIMUM": "0",
+   "STATISTICS_STDDEV": "1451.1211286664",
+   "STATISTICS_VALID_PERCENT": "100"
+  }
+ },
+ {
+  "plik": "01W0209.tif",
+  "crs": "EPSG:4326",
+  "dtype": "float32",
+  "nodata": "None",
+  "pasma": 30,
+  "wymiary": [
+   9195,
+   9287
+  ],
+  "piksel_m": [
+   0.029268054031959957,
+   0.030852917774113694
+  ],
+  "transform": [
+   4.1003296066787856e-07,
+   0.0,
+   19.98244521466543,
+   0.0,
+   -2.7902506714158566e-07,
+   50.11900159174495
+  ],
+  "bounds": [
+   19.98244521466543,
+   50.11643595625258,
+   19.98625319077115,
+   50.11900159174495
+  ],
+  "tagi": {
+   "DataType": "Generic",
+   "AREA_OR_POINT": "Area"
+  },
+  "opisy": [
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None"
+  ],
+  "tagi_pasma_21": {
+   "RepresentationType": "ATHEMATIC"
+  }
+ },
+ {
+  "plik": "01W0909.tif",
+  "crs": "EPSG:4326",
+  "dtype": "uint16",
+  "nodata": "None",
+  "pasma": 30,
+  "wymiary": [
+   8332,
+   9048
+  ],
+  "piksel_m": [
+   0.02004520389422465,
+   0.019963965869170784
+  ],
+  "transform": [
+   2.808256194155711e-07,
+   1.2937300353436967e-07,
+   19.982593176169473,
+   8.349438182053519e-08,
+   -1.8054846409798673e-07,
+   50.118239432183174
+  ],
+  "bounds": [
+   19.982593176169473,
+   50.11673510238031,
+   19.986212022239393,
+   50.118994889349885
+  ],
+  "tagi": {
+   "TIFFTAG_SOFTWARE": "v1.0.0",
+   "TIFFTAG_DATETIME": "2026:10:25 02:04:39",
+   "AREA_OR_POINT": "Area"
+  },
+  "opisy": [
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None"
+  ],
+  "tagi_pasma_21": {}
+ },
+ {
+  "plik": "01W1509.tif",
+  "crs": "EPSG:4326",
+  "dtype": "uint16",
+  "nodata": "None",
+  "pasma": 30,
+  "wymiary": [
+   9548,
+   8925
+  ],
+  "piksel_m": [
+   0.02005028298783936,
+   0.01995780331973131
+  ],
+  "transform": [
+   2.808961141318638e-07,
+   1.2964967832115254e-07,
+   19.9825984937642,
+   8.32922250784511e-08,
+   -1.8049273174282662e-07,
+   50.11824224011162
+  ],
+  "bounds": [
+   19.9825984937642,
+   50.11651889550894,
+   19.98634338671144,
+   50.118985623220446
+  ],
+  "tagi": {
+   "TIFFTAG_SOFTWARE": "v1.0.0",
+   "TIFFTAG_DATETIME": "2026:10:10 12:19:14",
+   "AREA_OR_POINT": "Area"
+  },
+  "opisy": [
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None"
+  ],
+  "tagi_pasma_21": {}
+ },
+ {
+  "plik": "01W0110.tif",
+  "crs": "EPSG:4326",
+  "dtype": "uint16",
+  "nodata": "None",
+  "pasma": 30,
+  "wymiary": [
+   9621,
+   8947
+  ],
+  "piksel_m": [
+   0.020060642394724285,
+   0.020005238427980545
+  ],
+  "transform": [
+   2.810412762099682e-07,
+   1.2964084009410818e-07,
+   19.982601151732503,
+   8.338609058561493e-08,
+   -1.809217214533303e-07,
+   50.11825485400591
+  ],
+  "bounds": [
+   19.982601151732503,
+   50.11651420612381,
+   19.9863629025533,
+   50.119000909358384
+  ],
+  "tagi": {
+   "TIFFTAG_SOFTWARE": "v1.0.0",
+   "TIFFTAG_DATETIME": "2026:10:10 12:56:39",
+   "AREA_OR_POINT": "Area"
+  },
+  "opisy": [
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None"
+  ],
+  "tagi_pasma_21": {}
+ },
+ {
+  "plik": "01W0310.tif",
+  "crs": "EPSG:4326",
+  "dtype": "uint16",
+  "nodata": "None",
+  "pasma": 30,
+  "wymiary": [
+   9594,
+   8929
+  ],
+  "piksel_m": [
+   0.020051214358716325,
+   0.020020717780279692
+  ],
+  "transform": [
+   2.809091856671459e-07,
+   1.2967158885499015e-07,
+   19.98259804236362,
+   8.31979995554507e-08,
+   -1.8106171233996864e-07,
+   50.11825336602181
+  ],
+  "bounds": [
+   19.98259804236362,
+   50.11651625995362,
+   19.986350349705916,
+   50.118996240959845
+  ],
+  "tagi": {
+   "TIFFTAG_SOFTWARE": "v1.0.0",
+   "TIFFTAG_DATETIME": "2026:10:10 13:16:21",
+   "AREA_OR_POINT": "Area"
+  },
+  "opisy": [
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None"
+  ],
+  "tagi_pasma_21": {}
+ },
+ {
+  "plik": "01W0610.tif",
+  "crs": "EPSG:4326",
+  "dtype": "uint16",
+  "nodata": "None",
+  "pasma": 30,
+  "wymiary": [
+   7958,
+   5445
+  ],
+  "piksel_m": [
+   0.019999367482009162,
+   0.019980616193901013
+  ],
+  "transform": [
+   2.801814532312017e-07,
+   1.2973588645423492e-07,
+   19.98267631960306,
+   8.388604723959942e-08,
+   -1.8069904492829247e-07,
+   50.118011193908934
+  ],
+  "bounds": [
+   19.98267631960306,
+   50.11657319090939,
+   19.985234345800304,
+   50.11846795343615
+  ],
+  "tagi": {
+   "TIFFTAG_SOFTWARE": "v1.0.0",
+   "TIFFTAG_DATETIME": "2026:10:10 13:36:09",
+   "AREA_OR_POINT": "Area"
+  },
+  "opisy": [
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None"
+  ],
+  "tagi_pasma_21": {}
+ },
+ {
+  "plik": "01W2710.tif",
+  "crs": "EPSG:4326",
+  "dtype": "uint16",
+  "nodata": "None",
+  "pasma": 30,
+  "wymiary": [
+   9660,
+   8517
+  ],
+  "piksel_m": [
+   0.020259693515658577,
+   0.020016774805065193
+  ],
+  "transform": [
+   2.8383064824301623e-07,
+   1.2975723784369855e-07,
+   19.98249517585831,
+   8.405477183249035e-08,
+   -1.810260531866912e-07,
+   50.118400209812464
+  ],
+  "bounds": [
+   19.98249517585831,
+   50.11665149813868,
+   19.986166016406965,
+   50.11911610430416
+  ],
+  "tagi": {
+   "TIFFTAG_SOFTWARE": "v1.0.0",
+   "TIFFTAG_DATETIME": "2026:10:30 10:32:00",
+   "AREA_OR_POINT": "Area"
+  },
+  "opisy": [
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None"
+  ],
+  "tagi_pasma_21": {}
+ },
+ {
+  "plik": "02D2710.tif",
+  "crs": "EPSG:4326",
+  "dtype": "uint16",
+  "nodata": "None",
+  "pasma": 30,
+  "wymiary": [
+   7004,
+   5100
+  ],
+  "piksel_m": [
+   0.020050700262842128,
+   0.01997960749987302
+  ],
+  "transform": [
+   2.8092021904600056e-07,
+   1.2955468358124908e-07,
+   20.00509778580024,
+   8.410132884464211e-08,
+   -1.806899225846313e-07,
+   50.1212823547137
+  ],
+  "bounds": [
+   20.00509778580024,
+   50.12001680249592,
+   20.007437879921177,
+   50.12171127149081
+  ],
+  "tagi": {
+   "TIFFTAG_SOFTWARE": "v1.0.0",
+   "TIFFTAG_DATETIME": "2026:10:30 11:44:17",
+   "AREA_OR_POINT": "Area"
+  },
+  "opisy": [
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None"
+  ],
+  "tagi_pasma_21": {}
+ }
+]

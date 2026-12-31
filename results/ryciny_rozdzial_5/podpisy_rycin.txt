@@ -1,0 +1,51 @@
+PODPISY RYCIN DO ROZDZIAŁU 5
+Numery Fig. to propozycja kolejności. Przy każdym podpisie podano nazwę pliku.
+
+5.1 Zgodność danych UAV i PlanetScope
+[moje/wykres_heatmap_korelacja_pearson.png]
+Fig. 5.1. Współczynniki korelacji Pearsona między wskaźnikami z UAV i PlanetScope, wszystkie terminy łącznie (n = 17 448 oczek 3 × 3 m; opracowanie własne).
+
+[moje/wykres_korelacje_w_czasie.png]
+Fig. 5.2. Współczynniki korelacji Pearsona między tym samym wskaźnikiem z UAV i PlanetScope w kolejnych terminach. Nalot z 06.10.2026 objął tylko część pola (n = 1371; opracowanie własne).
+
+[moje/wykres_scatter_regresja_FVC.png]
+Fig. 5.3. Zależność między wskaźnikami z PlanetScope i UAV. Kolor oznacza frakcję pokrycia roślinnością (FVC), linia czerwona regresję liniową, a linia przerywana zależność 1:1 (opracowanie własne).
+
+5.2 Porównanie modeli
+[moje/wykres_3_walidacje_R2_3_modele.png]
+Fig. 5.4. Współczynnik determinacji R² trzech modeli uczenia maszynowego w walidacji blokowej, czasowej (LODO) i blokowo-czasowej (ST-CV) (opracowanie własne).
+
+[moje/wykres_baseline_vs_ML_ST_RMSE.png]
+Fig. 5.5. Błąd RMSE surowych danych PlanetScope, prostych metod i modeli uczenia maszynowego w walidacji ST-CV (opracowanie własne).
+
+[moje/wykres_baseline_vs_ML_ST_R2.png]
+Fig. 5.6. Współczynnik determinacji R² prostych metod i modeli uczenia maszynowego w walidacji ST-CV. Lin1D oznacza regresję liniową z tym samym wskaźnikiem z PlanetScope. Pominięto surowe dane PlanetScope, dla których R² jest ujemne (opracowanie własne).
+
+5.3 Znaczenie cech
+[moje/wykres_ablacja_2x2_RF_vs_Ridge_Blokowa_ST.png]
+Fig. 5.7. Wpływ rozbudowy zestawu cech na R² modeli Random Forest i Ridge w walidacji blokowej i ST-CV (opracowanie własne).
+
+[moje/wykres_feature_importance_RF_v2.png]
+Fig. 5.8. Ważność 20 najistotniejszych cech w modelach Random Forest (opracowanie własne).
+
+5.4 Błędy w kolejnych terminach
+[dodatkowe/dodatkowa_B_bledy_NDVI_w_terminach.png]
+Fig. 5.9. Błąd RMSE i błąd systematyczny (Bias) NDVI w terminie pominiętym podczas uczenia, walidacja ST-CV (opracowanie własne).
+
+5.5 Mapy po kalibracji
+[moje/plansza_kalibracja_bledy_KDE_Ridge_NDVI_01W_2026-10-01.png]
+Fig. 5.10. Kalibracja NDVI modelem Ridge w terminie o najmniejszym błędzie (Węgrzce, 01.10.2026; opracowanie własne; dane PlanetScope: Imagery © 2026 Planet Labs PBC).
+
+[moje/plansza_kalibracja_bledy_KDE_Ridge_NDVI_01W_2026-09-02.png]
+Fig. 5.11. Kalibracja NDVI modelem Ridge w terminie o największym błędzie (Węgrzce, 02.09.2026; opracowanie własne; dane PlanetScope: Imagery © 2026 Planet Labs PBC).
+
+5.6 Strefy wigoru
+[dodatkowe/dodatkowa_D_strefy_dwa_warianty.png]
+Fig. 5.12. Strefy wigoru łanu (Węgrzce, 01.10.2026) wyznaczone algorytmem k-średnich. Górny rząd: progi stref wyznaczone na danych UAV, dolny rząd: progi wyznaczone osobno dla każdego źródła. Acc oznacza zgodność z UAV, κ współczynnik kappa (opracowanie własne; dane PlanetScope: Imagery © 2026 Planet Labs PBC).
+
+5.7 Test zewnętrzny
+[moje/mapa_test_Dziekanowice_2026-10-27_NDVI.png]
+Fig. 5.13. NDVI na polu testowym (Dziekanowice, 27.10.2026) z UAV, z surowych danych PlanetScope i po kalibracji modelem Random Forest (opracowanie własne; dane PlanetScope: Imagery © 2026 Planet Labs PBC).
+
+[dodatkowe/dodatkowa_C_Dziekanowice_R2.png]
+Fig. 5.14. Współczynnik determinacji R² prostych metod i modeli na polu testowym w Dziekanowicach. Wartość ujemna oznacza wynik gorszy od przyjęcia średniej (opracowanie własne).

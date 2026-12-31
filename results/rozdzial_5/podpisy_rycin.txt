@@ -1,0 +1,36 @@
+PODPISY RYCIN DO ROZDZIAŁU 5 (do wklejenia pod ryciny)
+
+5.1
+Fig. 5.1. Współczynniki korelacji Pearsona między wskaźnikami z UAV i PlanetScope, wszystkie terminy łącznie (n = 17 448 oczek 3 × 3 m; opracowanie własne).
+
+Fig. 5.2. Współczynniki korelacji Pearsona między tym samym wskaźnikiem z UAV i PlanetScope w kolejnych terminach. Nalot z 06.10.2026 objął tylko część pola (n = 1371; opracowanie własne).
+
+Fig. 5.3. Zależność między wskaźnikami z PlanetScope i UAV na losowej próbie 6000 oczek. Kolor oznacza frakcję pokrycia roślinnością (FVC), linia czerwona regresję liniową, a linia przerywana zależność 1:1. Skale osi x i y są różne. Grupa punktów o RENDVI z UAV poniżej 0,15 pochodzi głównie z nalotu z 10.08.2026, w którym pasmo 741 nm było prześwietlone (opracowanie własne).
+
+5.2
+Fig. 5.4. Współczynnik determinacji R² trzech modeli uczenia maszynowego w walidacji blokowej, czasowej (LODO) i blokowo-czasowej (ST-CV) (opracowanie własne).
+
+Fig. 5.5. Błąd RMSE surowych danych PlanetScope, prostych metod i modeli uczenia maszynowego w walidacji ST-CV. Lin1D oznacza regresję z tym samym wskaźnikiem, a „1D (RENDVI)” regresję z RENDVI z PlanetScope jako jedyną zmienną (opracowanie własne).
+
+Fig. 5.6. Współczynnik determinacji R² prostych metod i modeli uczenia maszynowego w walidacji ST-CV. Pominięto surowe dane PlanetScope, dla których R² wynosi od −5,28 do −2,69 (opracowanie własne).
+
+5.3
+Fig. 5.7. Wpływ rozbudowy zestawu cech na R² modeli Random Forest i Ridge w walidacji blokowej i ST-CV. W nawiasach podano liczbę cech, a zacieniono krok dodania cech sąsiedztwa 3 × 3. Osie pionowe nie zaczynają się od zera (opracowanie własne).
+
+Fig. 5.8. Ważność 20 najistotniejszych cech w modelach Random Forest. Oznaczenia: PS_re_ratio = RENDVI/NDVI, PS_soil_diff = NDVI − SAVI, PS_soil_ratio = SAVI/NDVI; przyrostki mean3x3, std3x3 i diff3x3 oznaczają średnią i odchylenie standardowe w oknie 3 × 3 oraz różnicę między oczkiem środkowym a tą średnią (opracowanie własne).
+
+5.4
+Fig. 5.9. Błąd RMSE i błąd systematyczny (Bias) NDVI w terminie pominiętym podczas uczenia, walidacja ST-CV (opracowanie własne).
+
+5.5
+Fig. 5.10. Kalibracja NDVI modelem Ridge w terminie o najmniejszym błędzie (Węgrzce, 01.10.2026): A) surowy PlanetScope, B) UAV, C–D) wynik w walidacji blokowej i ST-CV, E–F) mapy błędów, G) rozkłady wartości (opracowanie własne; dane PlanetScope: Imagery © 2026 Planet Labs PBC).
+
+Fig. 5.11. Kalibracja NDVI modelem Ridge w terminie o największym błędzie (Węgrzce, 02.09.2026). Oznaczenia jak na Fig. 5.10; skale barw obu rycin są różne (opracowanie własne; dane PlanetScope: Imagery © 2026 Planet Labs PBC).
+
+5.6
+Fig. 5.12. Strefy wigoru łanu (Węgrzce, 01.10.2026) wyznaczone algorytmem k-średnich: A–C) progi stref wyznaczone na danych UAV, D–F) progi wyznaczone osobno dla każdego źródła. Acc oznacza zgodność z UAV, κ współczynnik kappa (opracowanie własne; dane PlanetScope: Imagery © 2026 Planet Labs PBC).
+
+5.7
+Fig. 5.13. NDVI na polu testowym (Dziekanowice, 27.10.2026) z UAV, z surowych danych PlanetScope oraz po kalibracji modelami Ridge i Random Forest. Skalę barw dobrano do wartości z UAV (opracowanie własne; dane PlanetScope: Imagery © 2026 Planet Labs PBC).
+
+Fig. 5.14. Współczynnik determinacji R² prostych metod i modeli na polu testowym w Dziekanowicach (opracowanie własne).

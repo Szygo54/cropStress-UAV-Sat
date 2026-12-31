@@ -1,0 +1,22 @@
+Wariant,Data nalotu,n,Surowy PlanetScope: Acc (%),Surowy PlanetScope: Kappa,Stały offset ST: Acc (%),Stały offset ST: Kappa,Kalibrowany Ridge ST: Acc (%),Kalibrowany Ridge ST: Kappa
+Względny (per termin),2026-08-10,2673,31.4,0.0,55.2,0.317,65.5,0.483
+Względny (per termin),2026-09-02,2859,25.3,-0.005,44.7,0.101,63.0,0.418
+Względny (per termin),2026-09-09,2422,24.7,0.0,62.4,0.399,54.4,0.265
+Względny (per termin),2026-09-15,2715,13.7,0.0,70.4,0.497,75.6,0.592
+Względny (per termin),2026-10-01,2705,12.4,0.0,53.4,0.263,75.9,0.588
+Względny (per termin),2026-10-03,2703,14.1,0.0,31.4,-0.006,54.2,0.286
+Względny (per termin),2026-10-06,1371,21.9,0.0,49.5,0.25,40.8,0.155
+Bezwzględny (cały sezon),2026-08-10,2673,38.1,0.0,59.3,0.355,66.0,0.467
+Bezwzględny (cały sezon),2026-09-02,2859,45.6,0.0,39.3,0.064,59.3,0.349
+Bezwzględny (cały sezon),2026-09-09,2422,25.4,0.0,59.2,0.324,57.8,0.339
+Bezwzględny (cały sezon),2026-09-15,2715,11.3,0.0,71.7,0.493,77.3,0.61
+Bezwzględny (cały sezon),2026-10-01,2705,3.3,0.0,66.1,0.389,77.9,0.562
+Bezwzględny (cały sezon),2026-10-03,2703,2.5,0.0,55.7,0.264,70.5,0.439
+Bezwzględny (cały sezon),2026-10-06,1371,9.6,0.0,45.2,0.148,46.5,0.201
+Niezależny (per termin),2026-08-10,2673,67.2,0.507,66.6,0.497,66.9,0.503
+Niezależny (per termin),2026-09-02,2859,70.3,0.549,69.6,0.538,69.4,0.536
+Niezależny (per termin),2026-09-09,2422,67.5,0.507,66.3,0.487,67.7,0.494
+Niezależny (per termin),2026-09-15,2715,62.8,0.429,64.1,0.444,67.8,0.495
+Niezależny (per termin),2026-10-01,2705,69.7,0.524,68.2,0.504,67.7,0.494
+Niezależny (per termin),2026-10-03,2703,69.6,0.525,70.0,0.533,71.3,0.549
+Niezależny (per termin),2026-10-06,1371,70.3,0.551,69.1,0.533,72.9,0.578

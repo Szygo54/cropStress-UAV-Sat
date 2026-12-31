@@ -3,3 +3,8 @@ wegrzce_tify/
 *.tiff
 .env
 *.xlsx
+
+# Dane PlanetScope (licencja Planet): sceny oraz tabele z wartościami pikseli
+results/planet/
+*.aux.xml
+baza_*.csv
