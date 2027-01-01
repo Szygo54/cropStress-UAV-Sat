@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+rasterio
+geopandas
+shapely
+pyproj
+matplotlib
+seaborn
+requests
+python-dotenv
+jupyter
